@@ -11,7 +11,7 @@ I started with data analysis and I'm now moving toward data engineering. I like 
 ```text
   [ where I started ]                [ where I'm heading ]
  
-   SQL · Python · R     ──────►       Spark · Airflow · Kafka,
+   SQL · Python · R     ──────►       Spark · Airflow · dbt
    statistics, EDA                    data modeling, orchestration
    notebooks                          pipelines, cloud (Azure)
 ```
@@ -29,10 +29,8 @@ I started with data analysis and I'm now moving toward data engineering. I like 
  
 ```python
 learning = {
-    "tools":   ["Apache Spark", "Apache Airflow", "Apache Kafka"],
-    "data_platform": ["Databricks"],
-    "theory":  ["Star and snowflake schemas", "Dimensional modeling", "SCD types"],
-    "cloud":   ["Microsoft Azure"],
+    "now":  ["Apache Spark (Databricks)", "Dimensional modeling (star schema, SCD)"],
+    "next": ["dbt", "Apache Airflow", "Microsoft Azure"]
 }
 ```
  
